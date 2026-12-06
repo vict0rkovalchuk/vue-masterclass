@@ -1,5 +1,5 @@
 <template>
   <div>
-    Notifications
+    Favorites
   </div>
 </template>
